@@ -1,0 +1,17 @@
+{
+  "skill": "Machine Learning (ML)",
+  "name": "customer-churn-predictor-skill",
+  "title": "Customer Churn Prediction Dashboard",
+  "description": "A complete machine learning solution that predicts customer churn with interactive visualizations and model insights. Includes data preprocessing, feature engineering, model training with multiple algorithms, and a web dashboard for business users to explore predictions and key churn factors.",
+  "tech_stack": [
+    "Python",
+    "scikit-learn",
+    "pandas",
+    "matplotlib",
+    "seaborn",
+    "streamlit",
+    "numpy"
+  ],
+  "built_at": "2026-03-11T16:23:38.974148",
+  "built_by": "portfolio-agent"
+}
